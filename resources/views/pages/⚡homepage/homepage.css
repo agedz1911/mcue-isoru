@@ -1,4 +1,43 @@
 /* Animasi Ombak Horizontal Tanpa Putus */
+.tulisan {
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.tulisan2 {
+    font-family: "Archivo Black", sans-serif;
+    /* font-optical-sizing: auto; */
+}
+.text-metallic {
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    /* Membuat outline luar warna hitam tipis */
+    -webkit-text-stroke: 1.5px #d4d6d8;
+    filter: drop-shadow(0px 0px 1px rgba(0, 0, 0, 0.6));
+}
+
+/* Efek bayangan 3D blok hitam padat memanjang ke bawah kiri */
+.effect-3d {
+    text-shadow:
+        -1px 1px 0 #000,
+        -2px 2px 0 #000,
+        -3px 3px 0 #000,
+        -4px 4px 0 #000,
+        -5px 5px 0 #000,
+        -6px 6px 0 #000,
+        -7px 7px 0 #000,
+        -8px 8px 0 #000,
+        -9px 9px 0 #000,
+        -10px 10px 0 #000,
+        -11px 11px 0 #000,
+        -12px 12px 0 #000,
+        -13px 13px 0 #000,
+        -14px 14px 0 #000,
+        -15px 15px 0 #000,
+        -16px 16px 0 #000;
+}
 .banner {
     background-image: url(../images/background/bg.png);
     background-repeat: no-repeat;
@@ -23,7 +62,7 @@
     font-size: clamp(15px, 2.2vw, 18px);
     letter-spacing: 0.14em;
     text-transform: uppercase;
-    color: #84328a;
+    color: #b61e2d;
     white-space: nowrap;
 }
 

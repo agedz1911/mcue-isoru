@@ -194,7 +194,7 @@ return [
 
     'navigate' => [
         'show_progress_bar' => true,
-        'progress_bar_color' => '#bbe2da',
+        'progress_bar_color' => '#b61e2d',
     ],
 
     /*

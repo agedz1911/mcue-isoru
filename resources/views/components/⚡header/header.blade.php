@@ -7,8 +7,8 @@
 
     <div class="navbar w-full max-w-7xl mx-auto justify-between py-3">
         <div class="navbar-start w-full max-w-40">
-            <img src="{{ asset('assets/images/logo-dark.png') }}" alt="Logo" class="h-12" x-show="!scrolled">
-            <img src="{{ asset('assets/images/logo-dark.png') }}" alt="Logo" class="h-12" x-show="scrolled"
+            <img src="{{ asset('assets/images/logo-dark.png') }}" alt="Logo" class="h-12" x-show="scrolled">
+            <img src="{{ asset('assets/images/logo-dark.png') }}" alt="Logo" class="h-12" x-show="!scrolled"
                 style="display: none">
         </div>
         <div class="navbar-end hidden lg:flex w-full">
@@ -19,7 +19,7 @@
             <input id="my-drawer-5" type="checkbox" class="drawer-toggle" />
             <div class="drawer-content">
                 <!-- Page content here -->
-                <label for="my-drawer-5" class="drawer-button" :class="scrolled ? 'text-secondary' : ''">
+                <label for="my-drawer-5" class="drawer-button text-primary" :class="scrolled ? 'text-white' : ''">
                     <i class="fa-solid fa-bars text-2xl hover:cursor-pointer hover:scale-110"></i>
                 </label>
             </div>

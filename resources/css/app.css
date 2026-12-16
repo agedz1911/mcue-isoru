@@ -7,49 +7,51 @@
 
 @theme {
     --font-sans:
-        "Lato", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
+        "Poppins", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
         "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
 
 @plugin "daisyui" {
-    themes: freshfan;
+    themes: farflame;
 }
+
 
 
 @plugin "daisyui/theme" {
-  name: "freshfan";
+  name: "farflame";
   default: false;
   prefersdark: false;
-  color-scheme: "light";
-  --color-base-100: oklch(98% 0 0);
-  --color-base-200: oklch(97% 0 0);
-  --color-base-300: oklch(92% 0 0);
-  --color-base-content: oklch(20% 0 0);
-  --color-primary: #bbe2da;
-  --color-primary-content: oklch(37% 0.01 67.558);
-  --color-secondary: #f298bf;
-  --color-secondary-content: oklch(97% 0.013 17.38);
-  --color-accent: #ff5322;
-  --color-accent-content: oklch(27% 0.072 132.109);
-  --color-neutral: #84328a;
-  --color-neutral-content: oklch(98% 0 0);
-  --color-info: #006283;
-  --color-info-content: oklch(97% 0.013 236.62);
-  --color-success: #4b826a;
-  --color-success-content: oklch(98% 0.031 120.757);
-  --color-warning: #f5921d;
+  color-scheme: "dark";
+  --color-base-100: oklch(12% 0.042 264.695);
+  --color-base-200: oklch(20% 0.042 265.755);
+  --color-base-300: oklch(27% 0.041 260.031);
+  --color-base-content: oklch(96% 0.007 247.896);
+  --color-primary: #b61e2d;
+  --color-primary-content: oklch(100% 0 0);
+  --color-secondary: #5b0708;
+  --color-secondary-content: oklch(97% 0.021 166.113);
+  --color-accent: #ffff00;
+  --color-accent-content: oklch(26% 0.079 36.259);
+  --color-neutral: oklch(92% 0.006 264.531);
+  --color-neutral-content: oklch(21% 0.006 285.885);
+  --color-info: oklch(60% 0.126 221.723);
+  --color-info-content: oklch(98% 0.019 200.873);
+  --color-success: oklch(62% 0.194 149.214);
+  --color-success-content: oklch(98% 0.018 155.826);
+  --color-warning: oklch(68% 0.162 75.834);
   --color-warning-content: oklch(98% 0.026 102.212);
-  --color-error: oklch(58% 0.253 17.585);
-  --color-error-content: oklch(96% 0.015 12.422);
+  --color-error: oklch(57% 0.245 27.325);
+  --color-error-content: oklch(97% 0.014 343.198);
   --radius-selector: 0.25rem;
   --radius-field: 0.5rem;
   --radius-box: 0.5rem;
-  --size-selector: 0.21875rem;
+  --size-selector: 0.25rem;
   --size-field: 0.25rem;
-  --border: 1.5px;
+  --border: 1px;
   --depth: 0;
-  --noise: 0;
+  --noise: 1;
 }
+
 
 
 @keyframes fadeUp {

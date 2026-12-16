@@ -1,9 +1,9 @@
-<div class="sm:flex flex-row justify-between items-center bg-neutral py-2 px-3 border-b border-primary/50">
+<div class="sm:flex flex-row justify-between items-center bg-base-100 py-2 px-3 border-b border-primary/50">
 
     <div class="hidden md:flex flex-wrap items-center gap-3 sm:gap-3 text-xs">
-        <span class="flex items-center gap-1.5 text-warning font-semibold">
-            <i class="fa-regular fa-calendar-days text-warning"></i>
-            <span>13 - 15 October, 2027</span>
+        <span class="flex items-center gap-1.5 text-primary font-semibold">
+            <i class="fa-regular fa-calendar-days text-primary"></i>
+            <span>6 - 8 May, 2027</span>
         </span>
         <!-- <span class="hidden md:inline text-secondary/30">|</span>
         <span class="hidden md:flex items-center gap-1.5 text-secondary font-semibold">
@@ -13,8 +13,8 @@
     </div>
 
     <div class="flex items-center justify-between gap-3 text-xs ml-auto">
-        <a href="{{ route('submission-abstract') }}" class="hover:text-warning text-white transition-colors md:flex items-center gap-1.5 cursor-pointer">
-            <i class="fa-solid fa-file-lines text-warning"></i>
+        <a href="{{ route('submission-abstract') }}" class="hover:text-primary text-white transition-colors md:flex items-center gap-1.5 cursor-pointer">
+            <i class="fa-solid fa-file-lines text-primary"></i>
             <span>Submit an Abstract</span>
         </a>
         <!-- <span class="text-secondary/25 hidden md:block">|</span>

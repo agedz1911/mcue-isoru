@@ -45,7 +45,7 @@ document.addEventListener("livewire:navigating", () => {
     animationFrames.forEach((frame) => cancelAnimationFrame(frame));
 }, { once: true });
 
-const targetDate = new Date("2027-08-15T08:00:00+07:00").getTime();
+const targetDate = new Date("2027-05-06T08:00:00+07:00").getTime();
 
 const daysEl = document.getElementById("days");
 const hoursEl = document.getElementById("hours");

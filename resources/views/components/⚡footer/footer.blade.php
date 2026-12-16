@@ -2,9 +2,8 @@
     <div class="border-b border-primary/20 ">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
             <div class="text-center">
-                <h3 class="text-4xl font-bold text-neutral">ASPS × PERPEDSI </h3>
-                <p class="text-sm mt-1 italic text-accent">Global Collaboration in Pediatric Surgery Toward
-                    A Better ASEAN Pediatric Healthcare</p>
+                <h3 class="text-4xl font-bold text-neutral">MCUE × ISORU </h3>
+                <p class="text-sm mt-1 italic text-primary">Advancing Global Expertise in Reconstructive Urology</p>
             </div>
         </div>
     </div>
@@ -14,7 +13,7 @@
             <div class="space-y-4">
                 <img src="{{asset('assets/images/logo-dark.png')}}" alt="ASMIUA 2027 × APSSM Logo" class="w-44 md:w-36">
                 <p class="text-xs leading-relaxed text-ivory-muted/80">
-                    19th ASEAN Society of Pediatric Surgery (ASPS) Congress (ASPS) <br> in conjunction with <br> The 4th Indonesian Pediatric Surgeon Association (PERPEDSI)
+                    20th Malang Continuing Urology Education
                 </p>
                 <div class="flex gap-3 pt-1">
                     <a href="#" aria-label="Instagram"
@@ -55,8 +54,8 @@
                     </li>
                     <li class="flex items-center gap-2.5">
                         <i class="fa-solid fa-envelope text-neutral"></i>
-                        <a href="mailto:asps2027@pharma-pro.com"
-                            class="hover:text-accent">asps2027@pharma-pro.com</a>
+                        <a href="mailto:mcue-isoru2027@pharma-pro.com"
+                            class="hover:text-accent">mcue-isoru2027@pharma-pro.com</a>
                     </li>
                     <li class="flex items-center gap-2.5">
                         <i class="fa-solid fa-phone text-neutral"></i>
@@ -64,14 +63,14 @@
                     </li>
                     <li class="flex items-center gap-2.5">
                         <i class="fa-brands fa-whatsapp text-neutral"></i>
-                        <a href="https://wa.me/+628170032730" class="hover:text-accent">+62 817-0032-730</a>
+                        <a href="https://wa.me/+6285891087800" class="hover:text-accent">+62 858-9108-7800</a>
                     </li>
                 </ul>
             </div>
         </div>
 
     </div>
-    <div class="sm:py-5 py-2 bg-neutral border-t border-primary">
+    <div class="sm:py-5 py-2 bg-base-300 border-t border-primary">
         <div class="w-full max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-white">
             <p>MIS - IT Pharma-Pro © {{ now()->year }}</p>
             <div class="flex gap-5">

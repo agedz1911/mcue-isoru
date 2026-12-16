@@ -54,7 +54,7 @@
     </div>
     @else
     <div class="max-w-md mx-auto px-4 py-8 ">
-        <img src="{{asset('assets/images/banner-new.png')}}" class="w-full rounded-2xl" alt="Banner">
+        {{-- <img src="{{asset('assets/images/banner-new.png')}}" class="w-full rounded-2xl" alt="Banner"> --}}
     </div>
     @endif
 </div>
