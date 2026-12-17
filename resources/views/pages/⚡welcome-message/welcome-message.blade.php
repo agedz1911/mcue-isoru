@@ -21,7 +21,7 @@
                             <div class="flex flex-col md:flex-row gap-3 items-center justify-center md:justify-start">
                                 <div class="{{ $people->count() > 1 ? 'w-24 h-24' : 'w-32 h-32' }} shrink-0">
                                     <div
-                                        class="w-full h-full rounded-full p-1 bg-linear-to-br from-primary via-warning to-primary shadow-lg">
+                                        class="w-full h-full rounded-full p-1 bg-linear-to-br from-primary via-transparent to-primary shadow-lg">
                                         <img src="{{ asset('storage/' . $person['image']) }}"
                                             onerror="this.src='https://placehold.co/400x400/5b0708/f5921d?text={{ urlencode($person['name']) }}'"
                                             alt="{{ $person['name'] }}"
@@ -41,11 +41,13 @@
                         <div class="border-t border-primary/50 pt-6 px-1 text-justify text-slate-300">
                             {!! str($message->description)->markdown()->sanitizeHtml() !!}
                         </div>
+                        <div class="border-t border-primary/50 mt-4">
+                            <p class="text-xs  text-slate-300 mt-4">{{ $message->remark }},</p>
+                        </div>
                         <div
-                            class="mt-4 card-footer border-t border-primary/50 flex flex-wrap gap-x-10 gap-y-4 justify-center md:justify-start">
+                            class="card-footer flex flex-wrap gap-x-10 gap-y-4 justify-center md:justify-start">
                             @foreach ($people as $person)
                             <div class="flex flex-col gap-1 mt-5">
-                                <p class="text-xs text-slate-300">{{ $message->remark }},</p>
                                 <h3 class="font-bold text-lg text-neutral mt-2">{{ $person['name'] }}</h3>
                                 <p class="text-xs text-warning mt-1">{{ $person['title'] }}</p>
                             </div>
