@@ -9,7 +9,7 @@
       class="absolute inset-0 w-full h-full object-cover scale-105"
     >
       <!-- Ganti URL src di bawah dengan file video lokal Anda (misal: assets/video/congress-banner.mp4) -->
-      <source src="{{asset('assets/images/background/malang.mp4')}}" type="video/webm" />
+      <source src="{{asset('assets/images/background/malang.webm')}}" type="video/webm" />
     </video>
 
     <!-- 2. OVERLAY GRADASI GELAP & TEAL AGAR TEKS KONTRAS -->
