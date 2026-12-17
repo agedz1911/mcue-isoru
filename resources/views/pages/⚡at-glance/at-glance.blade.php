@@ -12,7 +12,7 @@
 
     <livewire:breadcrumbs title="Program at Glance" category="Scientific Program" />
 
-    <section class="py-16 sm:py-24 bg-base-200 md:-mt-20">
+    <section class="py-16 sm:py-24 bg-base-100 md:-mt-20">
         <div class="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8">
             <div class="w-full mb-6 inline-flex flex-col md:flex-row items-start gap-2">
                 <label class="input input-primary rounded-xl input-lg w-full">
@@ -28,15 +28,15 @@
                 <div class="flex flex-col gap-2">
                     <div class="flex flex-wrap items-center">
                         <a href="{{ asset($downloads->first()->schedule ?? $downloads->first()->atglance) }}"
-                            target="_blank" rel="noopener noreferrer" class="btn btn-neutral btn-sm">
+                            target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
                             <i class="fa fa-download" aria-hidden="true"></i>
                             Download PDF Schedule
                         </a>
-                        <span class="text-xs italic text-gray-500">
+                        <span class="text-xs italic text-neutral">
                             Updated {{ \Carbon\Carbon::parse($downloads->first()->updated_at)->format('jS F, Y') }}
                         </span>
                     </div>
-                    <span class="text-xs italic text-gray-500">
+                    <span class="text-xs italic text-neutral">
                         The PDF schedule always reflects the most up-to-date information.
                     </span>
                 </div>
@@ -47,7 +47,7 @@
                 <nav class="flex gap-2 overflow-x-auto pb-1" aria-label="Programme dates">
                     @foreach ($days as $index => $day)
                     <button type="button" x-on:click="openTab = {{ $index + 1 }}"
-                        x-bind:class="openTab === {{ $index + 1 }} ? 'bg-warning shadow' : 'bg-base-100 hover:bg-accent hover:cursor-pointer'"
+                        x-bind:class="openTab === {{ $index + 1 }} ? 'bg-primary shadow' : 'bg-base-200 hover:bg-secondary hover:cursor-pointer'"
                         class="shrink-0 rounded-xl px-4 py-2 text-left transition">
                         {{-- <span class="block text-xs opacity-80">Programme</span> --}}
                         <span class="font-semibold">{{ $day['label'] }}</span>
@@ -57,7 +57,7 @@
 
                 @foreach ($days as $index => $day)
                 <section x-show="openTab === {{ $index + 1 }}" x-cloak
-                    class="overflow-hidden rounded-xl bg-base-100 border border-primary shadow-sm"
+                    class="overflow-hidden rounded-xl bg-base-200 border border-primary shadow-sm"
                     aria-label="{{ $day['label'] }} schedule">
                     @if ($day['sessions']->isEmpty())
                     <p class="p-6 text-center text-sm text-neutral">
@@ -103,7 +103,7 @@
                                     onclick="document.getElementById('session-{{ $session->id }}').showModal()"
                                     class="mb-1 block min-h-19 w-full rounded-lg border border-neutral/30 bg-neutral/10 p-2 text-left transition hover:ring-2 hover:ring-warning">
                                     <span
-                                        class="mb-1 inline-block rounded-full bg-warning px-2 py-0.5 text-[10px] font-semibold uppercase">
+                                        class="mb-1 inline-block rounded-full bg-secondary px-2 py-0.5 text-[10px] font-semibold uppercase">
                                         {{ $session->categorySession?->name ?: 'Session' }}
                                     </span>
                                     <span class="block font-semibold leading-tight">
@@ -117,10 +117,10 @@
                                 </button>
 
                                 <dialog id="session-{{ $session->id }}" class="modal">
-                                    <div class="modal-box max-h-[85vh] w-11/12 max-w-5xl text-left bg-base-100">
+                                    <div class="modal-box max-h-[85vh] w-11/12 max-w-5xl text-left bg-base-200">
                                         <div class="flex items-start justify-between gap-4">
                                             <div>
-                                                <span class="badge badge-primary badge-sm">
+                                                <span class="badge badge-secondary badge-sm">
                                                     {{ $session->categorySession?->name ?: 'Session' }}
                                                 </span>
                                                 <h2 class="mt-2 text-xl font-bold text-neutral">
@@ -166,7 +166,7 @@
                                                     </tr>
                                                     @empty
                                                     <tr>
-                                                        <td colspan="3" class="text-center text-secondary">
+                                                        <td colspan="3" class="text-center text-primary">
                                                             No session details available.
                                                         </td>
                                                     </tr>
@@ -175,7 +175,7 @@
                                             </table>
                                         </div>
                                         <div class="mt-4 justify-end flex">
-                                            <a href="{{ route('schedule', $session) }}" class="btn btn-info btn-sm">
+                                            <a href="{{ route('schedule', $session) }}" class="btn btn-primary btn-sm">
                                                 View Details <i class="fas fa-arrow-right ml-2"></i>
                                             </a>
                                         </div>

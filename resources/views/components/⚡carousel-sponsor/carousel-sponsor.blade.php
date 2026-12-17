@@ -1,5 +1,5 @@
 <div>
-    <section class="w-full pt-24 pb-3 px-2 lg:px-4 bg-base-200">
+    <section class="w-full pt-24 pb-3 px-2 lg:px-4 bg-base-100">
         <div class="border-b-2 border-dashed border-primary pb-10">
             <div class="">
                 <div class="text-center pb-6 w-60 m-auto">
@@ -40,11 +40,11 @@
                 }" @resize.window="handleResize()" @mouseenter="stopInterval()" @mouseleave="startInterval()"
                     @focusin="stopInterval()" @focusout="if (! $el.contains($event.relatedTarget)) startInterval()">
                     <div class="mb-4 flex items-center justify-end gap-2 px-2">
-                        <button type="button" class="btn btn-sm btn-neutral btn-outline rounded-full"
+                        <button type="button" class="btn btn-sm btn-primary btn-outline rounded-full"
                             aria-label="Previous sponsors" :disabled="maxIndex === 0" @click="prevSlide()">
                             <i class="fa-solid fa-chevron-left"></i>
                         </button>
-                        <button type="button" class="btn btn-sm btn-neutral btn-outline rounded-full"
+                        <button type="button" class="btn btn-sm btn-primary btn-outline rounded-full"
                             aria-label="Next sponsors" :disabled="maxIndex === 0" @click="nextSlide()">
                             <i class="fa-solid fa-chevron-right"></i>
                         </button>
@@ -54,10 +54,10 @@
                             class="grid grid-flow-col auto-cols-[100%] gap-4 transition-transform duration-700 ease-in-out sm:auto-cols-[calc((100%-1rem)/2)] md:auto-cols-[calc((100%-2rem)/3)] lg:auto-cols-[calc((100%-5rem)/6)]"
                             :style="`transform: translateX(calc(-${currentIndex * 100 / visibleItems}% - ${currentIndex / visibleItems}rem))`">
                             @foreach ($sponsors as $sponsor)
-                            <div class="group card bg-base-100 border-t-4 border-primary transition-all duration-300 ease-out hover:shadow-lg hover:shadow-primary/20 motion-safe:hover:-translate-y-1 motion-reduce:transition-none">
+                            <div class="group card bg-base-200/80 border-t-4 border-primary transition-all duration-300 ease-out hover:shadow-lg hover:shadow-primary/20 motion-safe:hover:-translate-y-1 motion-reduce:transition-none">
                                 <div class="items-center text-center card-body">
-                                    <div class="tooltip tooltip-warning tooltip-bottom" data-tip="{{$sponsor->company}}">
-                                        <span class="text-xs text-warning font-semibold tracking-wide text-center">
+                                    <div class="tooltip tooltip-primary tooltip-bottom" data-tip="{{$sponsor->company}}">
+                                        <span class="text-xs text-neutral font-semibold tracking-wide text-center">
                                         {{$sponsor->catSponsor->name}}
                                     </span>
                                     <div
@@ -78,7 +78,7 @@
                     </div>
                 </div>
                 <div class="text-center my-10">
-                    <a class="btn btn-neutral btn-outline rounded-xl uppercase" href="{{ route('sponsors') }}" wire:navigate>VIEW
+                    <a class="btn btn-primary btn-outline rounded-xl uppercase" href="{{ route('sponsors') }}" wire:navigate>VIEW
                         MORE Sponsors</a>
                 </div>
             </div>

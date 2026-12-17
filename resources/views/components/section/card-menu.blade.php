@@ -21,7 +21,7 @@
                 <h3 class="text-lg font-bold tracking-wider text-slate-200 group-hover:text-neutral transition-colors">
                     Welcome Message
                 </h3>
-                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
+                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-warning">
                     Read more
                     <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </span>
@@ -34,7 +34,7 @@
                 <h3 class="text-lg font-bold tracking-wider text-slate-200 group-hover:text-neutral transition-colors">
                     Organizing Committee
                 </h3>
-                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
+                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-warning">
                     View
                     <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </span>
@@ -47,7 +47,7 @@
                 <h3 class="text-lg font-bold tracking-wider text-slate-200 group-hover:text-neutral transition-colors">
                     Faculties
                 </h3>
-                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
+                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-warning">
                     View
                     <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </span>
@@ -60,7 +60,7 @@
                 <h3 class="text-lg font-bold tracking-wider text-slate-200 group-hover:text-neutral transition-colors">
                     Important Dates
                 </h3>
-                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
+                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-warning">
                     View
                     <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </span>
@@ -80,7 +80,7 @@
                 <h3 class="text-lg font-bold tracking-wider text-slate-200 group-hover:text-neutral transition-colors">
                     Abstract Submission
                 </h3>
-                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
+                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-warning">
                     Submit
                     <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </span>
@@ -93,7 +93,7 @@
                 <h3 class="text-lg font-bold tracking-wider text-slate-200 group-hover:text-neutral transition-colors">
                     Free Paper Schedule
                 </h3>
-                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
+                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-warning">
                     Read more
                     <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </span>
@@ -106,7 +106,7 @@
                 <h3 class="text-lg font-bold tracking-wider text-slate-200 group-hover:text-neutral transition-colors">
                     Free Paper Presentation Submission
                 </h3>
-                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
+                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-warning">
                     Submit
                     <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </span>
@@ -126,7 +126,7 @@
                 <h3 class="text-lg font-bold tracking-wider text-slate-200 group-hover:text-neutral transition-colors">
                     Program at Glance
                 </h3>
-                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
+                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-warning">
                     Learn more
                     <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </span>
@@ -139,7 +139,7 @@
                 <h3 class="text-lg font-bold tracking-wider text-slate-200 group-hover:text-neutral transition-colors">
                     Topics
                 </h3>
-                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
+                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-warning">
                     Learn more
                     <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </span>
@@ -152,7 +152,7 @@
                 <h3 class="text-lg font-bold tracking-wider text-slate-200 group-hover:text-neutral transition-colors">
                     Registration
                 </h3>
-                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
+                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-warning">
                     Register
                     <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </span>
@@ -165,7 +165,7 @@
                 <h3 class="text-lg font-bold tracking-wider text-slate-200 group-hover:text-neutral transition-colors">
                     Accommodation
                 </h3>
-                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
+                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-warning">
                     Book Now
                     <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </span>
@@ -185,7 +185,7 @@
                 <h3 class="text-lg font-bold tracking-wider text-slate-200 group-hover:text-neutral transition-colors">
                     Become a Sponsor
                 </h3>
-                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
+                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-warning">
                     Learn more
                     <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </span>
@@ -198,7 +198,7 @@
                 <h3 class="text-lg font-bold tracking-wider text-slate-200 group-hover:text-neutral transition-colors">
                     Venue
                 </h3>
-                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
+                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-warning">
                     Explore
                     <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </span>
@@ -209,9 +209,9 @@
                     <i class="fa w-5 h-5 font-bold fa-compass"></i>
                 </div>
                 <h3 class="text-lg font-bold tracking-wider text-slate-200 group-hover:text-neutral transition-colors">
-                    About Yogyakarta
+                    About Malang
                 </h3>
-                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent">
+                <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-warning">
                     Explore
                     <span class="transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </span>

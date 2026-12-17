@@ -16,7 +16,7 @@
     font-size: clamp(15px, 2.2vw, 18px);
     letter-spacing: 0.14em;
     text-transform: uppercase;
-    color: #84328a;
+    color: #fff;
     white-space: nowrap;
 }
 
@@ -24,10 +24,10 @@
     content: "";
     flex: 1;
     height: 1px;
-    background: linear-gradient(to right, #bbe2da, transparent);
+    background: linear-gradient(to right, #ab2b24, transparent);
     transition: background 0.35s ease;
 }
 
 .group-rule:hover::after {
-    background: linear-gradient(to right, #bbe2da, #bbe2da 65%, transparent);
+    background: linear-gradient(to right, #ab2b24, #ab2b24 65%, transparent);
 }

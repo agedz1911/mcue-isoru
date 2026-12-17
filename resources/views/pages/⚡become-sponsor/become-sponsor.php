@@ -4,7 +4,7 @@ use App\Models\BecomeSponsor;
 use Livewire\Attributes\Title;
 use Livewire\Component;
 
-new #[Title('Become a Sponsor - 19th ASPS')]
+new #[Title('Become a Sponsor')]
 class extends Component
 {
     public function render()

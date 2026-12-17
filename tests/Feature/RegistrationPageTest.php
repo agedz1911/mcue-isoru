@@ -66,7 +66,7 @@ test('registration tabs group active categories by region and show their active 
         ->and($xpath->query("(//input[@aria-label='Indonesia']/following-sibling::div[1]//table)[2]/thead//th[2]")->item(0)->textContent)
         ->toContain('Up to Apr 1, 2027')
         ->and($xpath->query("(//input[@aria-label='Indonesia']/following-sibling::div[1]//table)[2]/thead//th[3]")->item(0)->textContent)
-        ->toContain('Starts Apr 2, 2027')
+        ->toContain('Late/On-site Registration')
         ->and($xpath->query("//a[@href='https://example.com/register']")->length)->toBe(1)
         ->and($xpath->query("(//input[@aria-label='Indonesia']/following-sibling::div[1]//table)[1]/thead//th[@scope='col']")->length)->toBe(5)
         ->and($xpath->query("//input[@aria-label='International']/following-sibling::div[1]")->item(0)->textContent)
@@ -124,12 +124,45 @@ test('each registration fee displays its category currency when available', func
     $xpath = new DOMXPath($document);
 
     $fees = function (string $title) use ($xpath): array {
-        $cells = $xpath->query("//tr[td[normalize-space(.)='{$title}']]/td[position() >= 2 and position() <= 4]");
+        $cells = $xpath->query("//tr[td[normalize-space(.)='{$title}']]/td[position() >= 2 and position() < last()]");
 
         return array_map(fn ($cell) => trim($cell->textContent), iterator_to_array($cells));
     };
 
     expect($fees('Local fee'))->toBe(['IDR 1,000,000', 'IDR 0', '—'])
         ->and($fees('Foreign fee'))->toBe(['USD 100', 'USD 150', 'USD 200'])
-        ->and($fees('Other fee'))->toBe(['50', '—', '—']);
+        ->and($fees('Other fee'))->toBe(['50', '—']);
+});
+
+test('regular registration column is shown only when its category has a regular fee or date', function () {
+    $withoutRegular = CategoryReg::create(['category_registration' => 'No regular', 'wilayah_registration' => 'Region', 'is_active' => true]);
+    $withFee = CategoryReg::create(['category_registration' => 'Fee only', 'wilayah_registration' => 'Region', 'is_active' => true]);
+    $withDate = CategoryReg::create(['category_registration' => 'Date only', 'wilayah_registration' => 'Region', 'is_active' => true]);
+    CategoryReg::create(['category_registration' => 'Empty', 'wilayah_registration' => 'Region', 'is_active' => true]);
+
+    $withoutRegular->registrations()->create(['title' => 'Early and late', 'early_bird_reg' => 100, 'onsite_reg' => 200, 'is_Active' => true]);
+    $withoutRegular->registrations()->create(['title' => 'Inactive regular', 'normal_reg' => 150, 'is_Active' => false]);
+    $withFee->registrations()->create(['title' => 'Free regular', 'normal_reg' => 0, 'is_Active' => true]);
+    $withFee->registrations()->create(['title' => 'No regular fee', 'early_bird_reg' => 50, 'is_Active' => true]);
+    $withDate->registrations()->create(['title' => 'Regular date', 'date_normal_reg' => '2027-02-20', 'is_Active' => true]);
+
+    $document = new DOMDocument;
+    $document->loadHTML($this->get(route('reg&acc'))->assertOk()->getContent(), LIBXML_NOERROR | LIBXML_NOWARNING);
+    $xpath = new DOMXPath($document);
+
+    $withoutRegularTable = "//h1[normalize-space(.)='No regular']/following-sibling::div[1]//table";
+    $withFeeTable = "//h1[normalize-space(.)='Fee only']/following-sibling::div[1]//table";
+    $withDateTable = "//h1[normalize-space(.)='Date only']/following-sibling::div[1]//table";
+    $emptyTable = "//h1[normalize-space(.)='Empty']/following-sibling::div[1]//table";
+
+    expect($xpath->query("$withoutRegularTable/thead//th")->length)->toBe(4)
+        ->and($xpath->query("$withoutRegularTable/thead//th[contains(., 'Regular Registration')]")->length)->toBe(0)
+        ->and($xpath->query("$withoutRegularTable/tbody/tr/td")->length)->toBe(4)
+        ->and($xpath->query("$withoutRegularTable/tbody/tr/td[2]")->item(0)->textContent)->toContain('100')
+        ->and($xpath->query("$withoutRegularTable/tbody/tr/td[3]")->item(0)->textContent)->toContain('200')
+        ->and($xpath->query("$withFeeTable/thead//th[contains(., 'Regular Registration')]")->length)->toBe(1)
+        ->and($xpath->query("$withFeeTable/tbody/tr/td[3]")->item(0)->textContent)->toContain('0')
+        ->and($xpath->query("$withFeeTable/tbody/tr/td[3]")->item(1)->textContent)->toContain('—')
+        ->and($xpath->query("$withDateTable/thead//th[contains(., 'Regular Registration')]")->length)->toBe(1)
+        ->and($xpath->query("$emptyTable/tbody/tr/td[@colspan='4']")->length)->toBe(1);
 });

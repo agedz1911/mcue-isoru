@@ -5,7 +5,7 @@ use Illuminate\Contracts\View\View;
 use Livewire\Attributes\Title;
 use Livewire\Component;
 
-new #[Title('Sponsors - 19th ASPS')] class extends Component
+new #[Title('Sponsors')] class extends Component
 {
     public function render(): View
     {

@@ -4,7 +4,7 @@ use App\Models\GuidelineAbstract;
 use Livewire\Component;
 use Livewire\Attributes\Title;
 
-new #[Title('Abstract Submission - 19th ASPS')]
+new #[Title('Abstract Submission')]
 class extends Component
 {
     public function render()

@@ -6,13 +6,14 @@ use Illuminate\Support\Collection;
 use Livewire\Attributes\Title;
 use Livewire\Component;
 
-new #[Title('Program at Glance - 19th ASPS')]
+new #[Title('Program at Glance')]
 class extends Component
 {
     private const DAYS = [
-        '2027-10-13' => '13 October',
-        '2027-10-14' => '14 October',
-        '2027-10-15' => '15 October',
+        '2027-04-03' => '3 April',
+        '2027-05-06' => '6 May',
+        '2027-05-07' => '7 May',
+        '2027-05-08' => '8 May',
     ];
 
     private function scheduleDays(Collection $sessions): array

@@ -19,10 +19,10 @@
                     <a href="#" aria-label="Instagram"
                         class="w-9 h-9 rounded-lg bg-primary/50 border border-primary/30 hover:bg-primary hover:text-obsidian flex items-center justify-center transition-colors"><i
                             class="fa-brands fa-instagram"></i></a>
-                    <a href="#" aria-label="WhatsApp"
+                    <a href="https://wa.me/+6285891087800" aria-label="WhatsApp"
                         class="w-9 h-9 rounded-lg bg-primary/50 border border-primary/30 hover:bg-primary hover:text-obsidian flex items-center justify-center transition-colors"><i
                             class="fa-brands fa-whatsapp"></i></a>
-                    <a href="#" aria-label="Mobile"
+                    <a href="callto:+6285891087800" aria-label="Mobile"
                         class="w-9 h-9 rounded-lg bg-primary/50 border border-primary/30 hover:bg-primary hover:text-obsidian flex items-center justify-center transition-colors"><i
                             class="fa-solid fa-mobile-screen-button"></i></a>
                 </div>
@@ -32,12 +32,12 @@
             <div>
                 <h4 class="font-extrabold text-neutral text-sm uppercase tracking-widest mb-4">Quick Navigation</h4>
                 <ul class="space-y-2.5 text-sm">
-                    <li><a href="{{route('welcome-message')}}" class="hover:text-accent transition-colors">Welcome Messages</a></li>
-                    <li><a href="{{route('faculties')}}" class="hover:text-accent transition-colors">Faculties</a></li>
-                    <li><a href="{{route('at-glance')}}" class="hover:text-accent transition-colors">Scientific Program</a></li>
-                    <li><a href="{{route('reg&acc')}}" class="hover:text-accent transition-colors">Registration</a></li>
-                    <li><a href="{{route('submission-abstract')}}" class="hover:text-accent transition-colors">Submission</a></li>
-                    <li><a class="hover:text-accent transition-colors">Venue</a></li>
+                    <li><a href="{{route('welcome-message')}}" class="hover:text-primary transition-colors">Welcome Messages</a></li>
+                    <li><a href="{{route('faculties')}}" class="hover:text-primary transition-colors">Faculties</a></li>
+                    <li><a href="{{route('at-glance')}}" class="hover:text-primary transition-colors">Scientific Program</a></li>
+                    <li><a href="{{route('reg&acc')}}" class="hover:text-primary transition-colors">Registration</a></li>
+                    <li><a href="{{route('submission-abstract')}}" class="hover:text-primary transition-colors">Submission</a></li>
+                    <li><a class="hover:text-primary transition-colors">Venue</a></li>
                 </ul>
             </div>
 
@@ -55,7 +55,7 @@
                     <li class="flex items-center gap-2.5">
                         <i class="fa-solid fa-envelope text-neutral"></i>
                         <a href="mailto:mcue-isoru2027@pharma-pro.com"
-                            class="hover:text-accent">mcue-isoru2027@pharma-pro.com</a>
+                            class="hover:text-primary">mcue-isoru2027@pharma-pro.com</a>
                     </li>
                     <li class="flex items-center gap-2.5">
                         <i class="fa-solid fa-phone text-neutral"></i>
@@ -63,7 +63,7 @@
                     </li>
                     <li class="flex items-center gap-2.5">
                         <i class="fa-brands fa-whatsapp text-neutral"></i>
-                        <a href="https://wa.me/+6285891087800" class="hover:text-accent">+62 858-9108-7800</a>
+                        <a href="https://wa.me/+6285891087800" class="hover:text-primary">+62 858-9108-7800</a>
                     </li>
                 </ul>
             </div>

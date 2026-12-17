@@ -4,11 +4,6 @@ use Livewire\Component;
 use App\Models\GuidelineAbstract;
 use Livewire\Attributes\Title;
 
-new class extends Component
-    {
-        // public GuidelineAbstract $guidelineAbstract;
-        // public function mount()
-        // {
-        //     $this->guidelineAbstract =  GuidelineAbstract::latest()->first();
-        // }
-    };
+new #[Title('the 20th Malang Continuing Urology Education (MCUE)')] class extends Component {
+
+};

@@ -1,15 +1,15 @@
 <div>
     <livewire:breadcrumbs title="Contact Us" category="Contact" />
 
-    <section class="py-16 sm:py-24 bg-base-200 md:-mt-20">
+    <section class="py-16 sm:py-24 bg-base-100 md:-mt-20">
         <div class="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 justify-items-stretch ">
                 @foreach ($contacts as $contact)
-                <div class="card bg-base-100 shadow-sm border-l-4 border-{{$contact->color}} w-full">
+                <div class="card bg-base-200 shadow-sm border-l-4 border-{{$contact->color}} w-full">
                     <div class="card-body">
                         <h2 class="card-title text-{{$contact->color}}"> {{ $contact->title }} </h2>
                         @if ($contact->description !== null && $contact->description !== '')
-                        <div class="flex flex-col gap-0 text-gray-600">
+                        <div class="flex flex-col gap-0 text-slate-300">
                             {!! str($contact->description)->markdown() !!}
                         </div>
                         @endif
@@ -17,7 +17,7 @@
                             @foreach ($contact->contactDetails as $item)   
                             <div class="stat">
                                 <div class="stat-figure">
-                                    <i class="fa fa-{{ $item->icon }} inline-block text-4xl stroke-current"></i>
+                                    <i class="{{ $item->icon }} inline-block text-4xl stroke-current"></i>
                                 </div>
                                 <div class="stat-title font-semibold">{{ $item->name }}</div>
                                 <div class="stat-desc">{!! str($item->description)->markdown() !!}</div>

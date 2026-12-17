@@ -1,11 +1,11 @@
 <div>
     <livewire:breadcrumbs title="Become a Sponsor" category="Sponsors" />
 
-    <section class="py-16 sm:py-24 bg-base-200 md:-mt-20 px-3">
+    <section class="py-16 sm:py-24 bg-base-100 md:-mt-20 px-3">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="w-full mb-6 gap-2 ">
                 @if ($becomeSponsors->isEmpty())
-                <p class="rounded-3xl border border-primary/15 bg-base-300 px-6 py-12 text-center text-neutral/70">
+                <p class="rounded-3xl border border-primary/15 bg-base-200 px-6 py-12 text-center text-neutral/80">
                     Sponsor information is not available yet.
                 </p>
                 @endif
@@ -23,7 +23,7 @@
                     <h1 class="text-lg font-bold tracking-widest text-neutral uppercase">See our sponsors <i
                             class="fas fa-arrow-right"></i></h1>
                     <a href="{{ route('sponsors') }}" wire:navigate
-                        class="btn btn-outline btn-neutral py-2 px-6 tracking-wider">View Sponsors</a>
+                        class="btn btn-outline btn-primary py-2 px-6 tracking-wider">View Sponsors</a>
                 </div>
             </div>
         </div>

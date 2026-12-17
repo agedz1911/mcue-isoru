@@ -4,7 +4,7 @@ use App\Models\WelcomeMessage;
 use Livewire\Attributes\Title;
 use Livewire\Component;
 
-new #[Title('Welcome Message - 19th ASPS')]
+new #[Title('Welcome Message')]
 class extends Component
 {
     public function render()

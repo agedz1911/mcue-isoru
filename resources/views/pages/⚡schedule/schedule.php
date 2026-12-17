@@ -4,7 +4,7 @@ use App\Models\ScheduleSession;
 use Livewire\Attributes\Title;
 use Livewire\Component;
 
-new #[Title('Program Details - 19th ASPS')]
+new #[Title('Program Details')]
 class extends Component
 {
     public ScheduleSession $session;

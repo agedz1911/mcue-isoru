@@ -1,7 +1,7 @@
 <div>
     <livewire:breadcrumbs title="Important Dates" category="Congress Information" />
 
-    <section class="py-16 sm:py-24 bg-base-200 md:-mt-20 px-3">
+    <section class="py-16 sm:py-24 bg-base-100 md:-mt-20 px-3">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <ul class="timeline timeline-snap-icon max-md:timeline-compact timeline-vertical">
                 @foreach($importantDates as $index => $date)
@@ -10,10 +10,10 @@
                     <hr class="bg-warning" />
                     @endif
                     <div class="timeline-middle">
-                        <i class="fa fa-calendar-check-o text-neutral text-lg"></i>
+                        <i class="fa fa-calendar-check-o text-primary text-lg"></i>
                     </div>
                     @if($index % 2 === 0)
-                    <div class="timeline-start mb-10 md:text-end text-gray-500">
+                    <div class="timeline-start mb-10 md:text-end text-neutral">
                         <time class="font-mono italic">{{ $date->title }}</time>
                         <div class="text-lg font-black">
                             @if ($date->end_date && !$date->date)
@@ -33,7 +33,7 @@
                         </div>
                     </div>
                     @else
-                    <div class="timeline-end md:mb-10 text-gray-500">
+                    <div class="timeline-end md:mb-10 text-neutral">
                         <time class="font-mono italic">{{ $date->title }}</time>
                         <div class="text-lg font-black">
                             @if ($date->end_date !== null && !$date->date)
@@ -54,7 +54,7 @@
                     </div>
                     @endif
                     @if($index < $importantDates->count() - 1)
-                        <hr class="bg-warning" />
+                        <hr class="bg-secondary" />
                         @endif
                 </li>
                 @endforeach

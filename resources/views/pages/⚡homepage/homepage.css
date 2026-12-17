@@ -70,12 +70,12 @@
     content: "";
     flex: 1;
     height: 1px;
-    background: linear-gradient(to right, #bbe2da, transparent);
+    background: linear-gradient(to right, #761f1b, transparent);
     transition: background 0.35s ease;
 }
 
 .group-rule:hover::after {
-    background: linear-gradient(to right, #bbe2da, #bbe2da 65%, transparent);
+    background: linear-gradient(to right, #761f1b, #761f1b 65%, transparent);
 }
 
 .animate-wave-slow {

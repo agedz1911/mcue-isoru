@@ -24,26 +24,26 @@
             <a href="{{ route('welcome-message') }}" wire:navigate @if (request()->routeIs('welcome-message'))
                 aria-current="page" @endif
                 class="{{ request()->routeIs('welcome-message') ? 'text-primary after:w-full' : 'after:w-0' }} block
-                px-4 py-2.5 text-sm hover:text-secondary hover:bg-accent/60 hover:pl-5 transition-all
+                px-4 py-2.5 text-sm hover:text-secondary hover:bg-neutral/60 hover:pl-5 transition-all
                 duration-200">
                 Welcome Message
             </a>
             <a href="{{ route('committee') }}" wire:navigate @if (request()->routeIs('committee')) aria-current="page"
                 @endif
                 class="{{ request()->routeIs('committee') ? 'text-primary after:w-full' : 'after:w-0' }} block px-4
-                py-2.5 text-sm hover:text-secondary hover:bg-accent/60 hover:pl-5 transition-all duration-200">
+                py-2.5 text-sm hover:text-secondary hover:bg-neutral/60 hover:pl-5 transition-all duration-200">
                 Organizing Committee
             </a>
             <a href="{{ route('faculties') }}" wire:navigate @if (request()->routeIs('faculties')) aria-current="page"
                 @endif
                 class="{{ request()->routeIs('faculties') ? 'text-primary after:w-full' : 'after:w-0' }} block px-4
-                py-2.5 text-sm hover:text-secondary hover:bg-accent/60 hover:pl-5 transition-all duration-200">
+                py-2.5 text-sm hover:text-secondary hover:bg-neutral/60 hover:pl-5 transition-all duration-200">
                 Faculties
             </a>
             <a href="{{ route('important-dates') }}" wire:navigate @if (request()->routeIs('important-dates'))
                 aria-current="page" @endif
                 class="{{ request()->routeIs('important-dates') ? 'text-primary after:w-full' : 'after:w-0' }} block
-                px-4 py-2.5 text-sm hover:text-secondary hover:bg-accent/60 hover:pl-5 transition-all duration-200">
+                px-4 py-2.5 text-sm hover:text-secondary hover:bg-neutral/60 hover:pl-5 transition-all duration-200">
                 Important Dates
             </a>
         </div>
@@ -65,14 +65,14 @@
             <a href="{{ route('topics') }}" wire:navigate @if (request()->routeIs('topics'))
                 aria-current="page" @endif
                 class="{{ request()->routeIs('topics') ? 'text-primary after:w-full' : 'after:w-0' }} block px-4
-                py-2.5 text-sm hover:text-secondary hover:bg-accent/60 hover:pl-5 transition-all
+                py-2.5 text-sm hover:text-secondary hover:bg-neutral/60 hover:pl-5 transition-all
                 duration-200">
                 Topics
             </a>
             <a href="{{ route('at-glance') }}" wire:navigate @if (request()->routeIs('at-glance'))
                 aria-current="page" @endif
                 class="{{ request()->routeIs('at-glance') || request()->routeIs('schedule') ? 'text-primary after:w-full' : 'after:w-0' }} block px-4
-                py-2.5 text-sm hover:text-secondary hover:bg-accent/60 hover:pl-5 transition-all
+                py-2.5 text-sm hover:text-secondary hover:bg-neutral/60 hover:pl-5 transition-all
                 duration-200">
                 Program at Glance
             </a>
@@ -117,15 +117,15 @@
                 aria-current="page" @endif
                 class="{{ request()->routeIs('submission-abstract') ? 'text-primary after:w-full' : 'after:w-0' }}
                 block
-                px-4 py-2.5 text-sm hover:text-secondary hover:bg-accent/60 hover:pl-5 transition-all duration-200">
+                px-4 py-2.5 text-sm hover:text-secondary hover:bg-neutral/60 hover:pl-5 transition-all duration-200">
                 Abstract Submission
             </a>
             <a href="#"
-                class="block px-4 py-2.5 text-sm  hover:text-secondary hover:bg-accent/60 hover:pl-5 transition-all duration-200">
+                class="block px-4 py-2.5 text-sm  hover:text-secondary hover:bg-neutral/60 hover:pl-5 transition-all duration-200">
                 Free Paper Presentation Submission
             </a>
             <a href="#"
-                class="block px-4 py-2.5 text-sm  hover:text-secondary hover:bg-accent/60 hover:pl-5 transition-all duration-200">
+                class="block px-4 py-2.5 text-sm  hover:text-secondary hover:bg-neutral/60 hover:pl-5 transition-all duration-200">
                 Free Paper Schedule
             </a>
 
@@ -151,13 +151,13 @@
             <a href="{{ route('venue') }}" wire:navigate @if (request()->routeIs('venue'))
                 aria-current="page" @endif
                 class="{{ request()->routeIs('venue') ? 'text-primary after:w-full' : 'after:w-0' }} block px-4 py-2.5
-                text-sm hover:text-secondary hover:bg-accent/60 hover:pl-5 transition-all duration-200">
+                text-sm hover:text-secondary hover:bg-neutral/60 hover:pl-5 transition-all duration-200">
                 Venue
             </a>
             <a href="{{ route('visiting') }}" wire:navigate @if (request()->routeIs('visiting'))
                 aria-current="page" @endif
                 class="{{ request()->routeIs('visiting') ? 'text-primary after:w-full' : 'after:w-0' }} block px-4 py-2.5
-                text-sm hover:text-secondary hover:bg-accent/60 hover:pl-5 transition-all
+                text-sm hover:text-secondary hover:bg-neutral/60 hover:pl-5 transition-all
                 duration-200">
                 About Malang
             </a>
