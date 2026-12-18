@@ -64,8 +64,8 @@
                                     @endif
                                     <th scope="col"
                                         class="px-6 py-5 text-center text-xs font-bold uppercase tracking-wider text-neutral">
-                                        Late/On-site Registration
-                                        @foreach ($category->registrations->pluck('date_normal_reg')->filter()->unique()->sort() as $registrationDate)
+                                        Late/Normal Registration
+                                        @foreach ($category->registrations->pluck('date_early_bird')->filter()->unique()->sort() as $registrationDate)
                                         <div class="mt-1 text-xs font-medium normal-case tracking-normal text-neutral">
                                             {{ \Carbon\Carbon::parse($registrationDate)->addDay()->format('M j, Y') }}
                                             Onward</div>
@@ -81,8 +81,10 @@
                                     <td class="px-6 py-5 font-semibold ">
                                         {{ $registration->title }}
                                         @if ($registration->subtitle)
-                                        <div class="mt-1 text-sm font-normal text-secondary">{{ $registration->subtitle
-                                            }}</div>
+                                        <div class="mt-1 text-sm font-normal">{{ $registration->subtitle}}</div>
+                                        @endif
+                                        @if ($registration->description)
+                                        <div class="mt-1 text-xs italic text-slate-300">{!! str($registration->description)->markdown()->sanitizeHtml() !!}</div>
                                         @endif
                                     </td>
                                     @foreach ($showRegularRegistration ? ['early_bird_reg', 'normal_reg', 'onsite_reg'] : ['early_bird_reg', 'onsite_reg'] as $fee)
@@ -91,7 +93,7 @@
                                         @if (filled($category->currency)){{ $category->currency }} @endif{{
                                         number_format($registration->$fee) }}
                                         @else
-                                        —
+                                        TBA
                                         @endif
                                     </td>
                                     @endforeach
