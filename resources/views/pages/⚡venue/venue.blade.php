@@ -37,9 +37,9 @@
                                 onerror="this.src='https://placehold.co/900x450/5B2361/FFFFFF?text=Image+Not+Found'"
                                 alt="{{ $mainPicture->title }}" class="w-full h-full object-cover" />
                             <div
-                                class="absolute inset-0 bg-linear-to-t from-neutral/90 via-transparent to-transparent flex items-end p-5">
+                                class="absolute inset-0 bg-linear-to-t from-primary/90 via-transparent to-transparent flex items-end p-5">
                                 <div>
-                                    <span class="badge bg-warning border-none font-bold text-xs">{{
+                                    <span class="badge bg-primary border-none font-bold text-xs">{{
                                         $mainPicture->caption }}</span>
                                     <p class="font-display font-bold text-white text-lg mt-1">
                                         {{ $mainPicture->title }}
