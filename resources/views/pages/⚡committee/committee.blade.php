@@ -25,6 +25,7 @@
                 @foreach ($category->committees as $committee)
                 <div wire:key="committee-{{ $committee->id }}" style="animation-delay: {{ ($loop->index % 8) * 80 }}ms"
                     class="opacity-0 animate-fade-up card bg-base-200 rounded-3xl shadow-xl hover:shadow-primary/15 transition-shadow duration-300 border border-primary/50 hover:border-t-2 hover:border-t-primary py-6 px-1 text-center group w-full sm:w-64 lg:w-72">
+                    @if (!in_array($category->name, ['Patron', 'Board of Advisors'], true))
                     <div class="relative w-48 h-48 mx-auto mb-4">
                         <div
                             class="w-full h-full rounded-2xl p-1 bg-linear-to-br from-secondary via-primary to-secondary shadow-lg">
@@ -34,6 +35,7 @@
                                 class="w-full h-full rounded-2xl object-cover object-top border-2 border-neutral group-hover:scale-105 transition-transform duration-500" />
                         </div>
                     </div>
+                    @endif
                     <h3 class="font-bold text-lg text-neutral mt-2">{{ $committee->name }}</h3>
                     <p class="text-xs text-slate-400 mt-1">{{ $committee->title }}</p>
                 </div>
