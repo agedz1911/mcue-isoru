@@ -3,7 +3,7 @@
     <div class="hero-overlay bg-slate-800/30"></div>
     <div class="hero-content text-neutral-content">
       <div class="max-w-7xl flex flex-col items-center justify-between sm:flex-row">
-        <div class="w-full sm:w-1/2 order-2 sm:order-1">
+        <div class="w-full sm:w-1/2 order-2 sm:order-1 sm:mt-10">
           <div class="mb-5 flex items-center">
             <img src="{{asset('assets/images/logo_all.png')}}" alt="Logo" class="max-h-32">
           </div>
@@ -37,20 +37,34 @@
                   <i class="fa fa-calendar-o text-3xl text-primary"></i>
                   <div class="flex-1 min-w-0 ms-4">
                     <p class="text-sm font-extrabold  truncate">
-                      Thursday to Saturday
+                      April 3rd & May 6th - 8th, 2027
                     </p>
                     <p class="text-sm truncate">
-                      May 6th - 8th, 2027
+                      Saturday & Thursday to Saturday
                     </p>
                   </div>
                 </div>
                 <div class="flex items-center gap-1.5">
                   <i class="fa fa-map-marker text-3xl text-primary"></i>
-                  <div class="flex-1 min-w-0 ms-4">
+                  <div class="flex-1 min-w-0 ms-4 hidden sm:block">
                     <p class="text-sm font-extrabold  truncate">
+                      Animal Lab, Faculty of Veterinary, Universitas Brawijaya <br>
+                      Dr. Saiful Anwar General Hospital <br>
+                      Faculty of Medicine Universitas Brawijaya <br>
                       Grand Mercure Malang Mirama
                     </p>
                     <p class="text-sm truncate">
+                      Malang, Indonesia
+                    </p>
+                  </div>
+                  <div class="sm:hidden ms-4">
+                    <p class="text-sm font-extrabold ">
+                      Animal Lab, Faculty of Veterinary, Universitas Brawijaya <br>
+                      Dr. Saiful Anwar General Hospital <br>
+                      Faculty of Medicine Universitas Brawijaya <br>
+                      Grand Mercure Malang Mirama
+                    </p>
+                    <p class="text-sm">
                       Malang, Indonesia
                     </p>
                   </div>
@@ -126,7 +140,7 @@
               Malang Awaits
             </h2>
             <p class="text-neutral/70 pt-1 text-xs sm:text-sm">
-               6 - 8 May 2027 | Grand Mercure Malang Mirama, Malang, Indonesia
+              6 - 8 May 2027 | Grand Mercure Malang Mirama, Malang, Indonesia
             </p>
           </div>
           <div id="countdown-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-5 pt-2">
